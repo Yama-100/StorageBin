@@ -17,5 +17,5 @@ COPY . .
 EXPOSE 8000
 
 # Command to run the application
-# Use 0.0.0.0 for external access
-CMD ["uvicorn", "backend.main:app", "--host", "0.0.0.0", "--port", "8000"]
+# Render sets the PORT environment variable.
+CMD ["sh", "-c", "uvicorn backend.main:app --host 0.0.0.0 --port ${PORT:-8000}"]

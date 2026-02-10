@@ -19,7 +19,7 @@ app = FastAPI()
 # Mount static files
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
-# CORS for local dev
+# CORS for local dev and production
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
