@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Telegram Storage</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- User Info (Top Right) -->
+    <div id="userInfo" class="user-info-fixed">
+        <i class="fas fa-user-circle user-icon"></i>
+        <span id="userName" class="user-name"></span>
+    </div>
+
+    <div class="glass-container dashboard-container">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+            <h1 class="title" style="margin:0; text-align:left;">Dashboard</h1>
+            <button id="logoutBtn" style="width:auto; margin:0; background:rgba(255,255,255,0.1);">Logout</button>
+        </div>
+
+        <div class="upload-area" id="dropZone">
+            <h3>📂 Upload Folder</h3>
+            <p style="color:var(--text-secondary)">Drag & drop a folder here or click to select</p>
+            <input type="file" id="fileInput" webkitdirectory directory multiple style="display: none;">
+        </div>
+
+        <div>
+            <h3>My Files</h3>
+            <div id="fileList" class="file-list">
+                <!-- Files will be populated here -->
+                <p style="text-align:center; color: var(--text-secondary);">Loading files...</p>
+            </div>
+        </div>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+
+</html>
